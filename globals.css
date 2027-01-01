@@ -1,6 +1,0 @@
-@import "tailwindcss";
-:root{color-scheme:dark}
-body{background:#14202b;color:#eef1ea;font-family:"IBM Plex Sans Arabic",sans-serif}
-.box{background:#1d2d3a;border:1px solid #365064;border-radius:6px;padding:.6rem;width:100%}
-.btn{border:1px solid #f2b84b;border-radius:999px;padding:.4rem 1rem}
-.btn:disabled{opacity:.4}
