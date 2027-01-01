@@ -1,4 +1,0 @@
-chatterbox-tts
-fastapi
-uvicorn
-soundfile
